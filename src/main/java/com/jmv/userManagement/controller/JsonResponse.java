@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.controller;
+package com.jmv.userManagement.controller;
 
 
 public class JsonResponse {

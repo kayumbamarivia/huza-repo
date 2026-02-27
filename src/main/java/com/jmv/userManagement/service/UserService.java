@@ -1,10 +1,10 @@
-package com.jmv.studentManagement.service;
+package com.jmv.userManagement.service;
 
 import java.util.List;
 
-import com.jmv.studentManagement.model.LoginDto;
-import com.jmv.studentManagement.model.RegisterDto;
-import com.jmv.studentManagement.model.User;
+import com.jmv.userManagement.model.LoginDto;
+import com.jmv.userManagement.model.RegisterDto;
+import com.jmv.userManagement.model.User;
 
 public interface UserService {
     User login(LoginDto loginDto);

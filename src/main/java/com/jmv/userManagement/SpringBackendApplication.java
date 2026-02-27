@@ -1,4 +1,4 @@
-package com.jmv.studentManagement;
+package com.jmv.userManagement;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

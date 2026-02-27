@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.exception;
+package com.jmv.userManagement.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.ResponseStatus;

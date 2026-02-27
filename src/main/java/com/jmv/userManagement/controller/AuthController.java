@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.controller;
+package com.jmv.userManagement.controller;
 
 import java.util.HashMap;
 import java.util.List;
@@ -15,13 +15,11 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.jmv.studentManagement.model.LoginDto;
-import com.jmv.studentManagement.model.RegisterDto;
-import com.jmv.studentManagement.model.User;
-import com.jmv.studentManagement.service.impl.JwtServiceImpl;
-import com.jmv.studentManagement.service.impl.UserServiceImpl;
-
-import jakarta.servlet.http.HttpServletRequest;
+import com.jmv.userManagement.model.LoginDto;
+import com.jmv.userManagement.model.RegisterDto;
+import com.jmv.userManagement.model.User;
+import com.jmv.userManagement.service.impl.JwtServiceImpl;
+import com.jmv.userManagement.service.impl.UserServiceImpl;
 
 @RestController
 @RequestMapping("/api")

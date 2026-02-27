@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.config;
+package com.jmv.userManagement.config;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.enums.SecuritySchemeIn;

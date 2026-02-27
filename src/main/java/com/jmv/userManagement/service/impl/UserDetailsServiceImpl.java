@@ -1,11 +1,11 @@
-package com.jmv.studentManagement.service.impl;
+package com.jmv.userManagement.service.impl;
 
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
-import com.jmv.studentManagement.repository.UserRepository;
+import com.jmv.userManagement.repository.UserRepository;
 
 
 @Service

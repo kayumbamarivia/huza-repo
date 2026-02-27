@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.filter;
+package com.jmv.userManagement.filter;
 
 import java.io.IOException;
 
@@ -9,8 +9,8 @@ import org.springframework.security.web.authentication.WebAuthenticationDetailsS
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
-import com.jmv.studentManagement.service.impl.JwtServiceImpl;
-import com.jmv.studentManagement.service.impl.UserDetailsServiceImpl;
+import com.jmv.userManagement.service.impl.JwtServiceImpl;
+import com.jmv.userManagement.service.impl.UserDetailsServiceImpl;
 
 import io.micrometer.common.lang.NonNull;
 import jakarta.servlet.FilterChain;

@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.model;
+package com.jmv.userManagement.model;
 
 import jakarta.persistence.*;
 

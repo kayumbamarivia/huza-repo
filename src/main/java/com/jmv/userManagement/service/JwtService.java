@@ -1,10 +1,10 @@
-package com.jmv.studentManagement.service;
+package com.jmv.userManagement.service;
 
 import java.util.function.Function;
 
 import org.springframework.security.core.userdetails.UserDetails;
 
-import com.jmv.studentManagement.model.User;
+import com.jmv.userManagement.model.User;
 
 import io.jsonwebtoken.Claims;
 

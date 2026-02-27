@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.config;
+package com.jmv.userManagement.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -13,8 +13,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
-import com.jmv.studentManagement.filter.JwtAuthFilter;
-import com.jmv.studentManagement.service.impl.UserDetailsServiceImpl;
+import com.jmv.userManagement.filter.JwtAuthFilter;
+import com.jmv.userManagement.service.impl.UserDetailsServiceImpl;
 
 @Configuration
 @EnableWebSecurity

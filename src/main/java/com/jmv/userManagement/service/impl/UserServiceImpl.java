@@ -1,4 +1,4 @@
-package com.jmv.studentManagement.service.impl;
+package com.jmv.userManagement.service.impl;
 
 import java.util.List;
 
@@ -6,12 +6,12 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
-import com.jmv.studentManagement.exception.ResourceNotFoundException;
-import com.jmv.studentManagement.model.LoginDto;
-import com.jmv.studentManagement.model.RegisterDto;
-import com.jmv.studentManagement.model.User;
-import com.jmv.studentManagement.repository.UserRepository;
-import com.jmv.studentManagement.service.UserService;
+import com.jmv.userManagement.exception.ResourceNotFoundException;
+import com.jmv.userManagement.model.LoginDto;
+import com.jmv.userManagement.model.RegisterDto;
+import com.jmv.userManagement.model.User;
+import com.jmv.userManagement.repository.UserRepository;
+import com.jmv.userManagement.service.UserService;
 
 @Service
 public class UserServiceImpl implements UserService {
